@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "announcements",
+  "info": {
+    "singularName": "announcement",
+    "pluralName": "announcements",
+    "displayName": "announcement"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "complexName": {
+      "type": "text"
+    },
+    "creatorName": {
+      "type": "text"
+    },
+    "playersNumber": {
+      "type": "integer"
+    },
+    "datetime": {
+      "type": "text"
+    }
+  }
+}
